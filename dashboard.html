@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard - Library Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <div class="header">
+            <h1>Library Dashboard</h1>
+            <div class="nav-menu">
+                <button onclick="showSection('books')">Browse Books</button>
+                <button onclick="showSection('myBooks')">My Books</button>
+                <button onclick="showSection('profile')">Profile</button>
+                <button onclick="logout()">Logout</button>
+            </div>
+        </div>
+
+        <div id="books" class="content-section">
+            <h2>Available Books</h2>
+            <div id="booksList" class="book-grid"></div>
+        </div>
+
+        <div id="myBooks" class="content-section hidden">
+            <h2>My Issued Books</h2>
+            <div id="myBooksList" class="book-grid"></div>
+        </div>
+
+        <div id="profile" class="content-section hidden">
+            <h2>My Profile</h2>
+            <form id="profileForm">
+                <input type="text" id="profileName" placeholder="Name" required>
+                <input type="tel" id="profileMobile" placeholder="Mobile" required>
+                <textarea id="profileAddress" placeholder="Address" required></textarea>
+                <button type="submit">Update Profile</button>
+                <button type="button" onclick="deleteProfile()" style="background: #dc3545; margin-top: 10px;">Delete Profile</button>
+            </form>
+        </div>
+    </div>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

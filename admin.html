@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Library Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <div class="header">
+            <h1>Admin Panel</h1>
+            <div class="nav-menu">
+                <button onclick="showSection('manageBooks')">Manage Books</button>
+                <button onclick="showSection('addBook')">Add Book</button>
+                <button onclick="showSection('manageUsers')">Manage Users</button>
+                <button onclick="logout()">Logout</button>
+            </div>
+        </div>
+
+        <div id="manageBooks" class="content-section">
+            <h2>Manage Books</h2>
+            <div id="adminBooksList" class="book-grid"></div>
+        </div>
+
+        <div id="addBook" class="content-section hidden">
+            <h2>Add New Book</h2>
+            <form id="addBookForm">
+                <input type="text" placeholder="Book Title" required>
+                <input type="text" placeholder="Author" required>
+                <input type="text" placeholder="ISBN" required>
+                <input type="text" placeholder="Category" required>
+                <input type="number" placeholder="Quantity" min="1" required>
+                <button type="submit">Add Book</button>
+            </form>
+        </div>
+
+        <div id="manageUsers" class="content-section hidden">
+            <h2>Manage Users</h2>
+            <div id="usersList"></div>
+        </div>
+    </div>
+    <script src="js/admin.js"></script>
+</body>
+</html>
